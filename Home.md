@@ -14,3 +14,9 @@ Following platforms should be considered during development phase:
 * [Unity 3D - popular gaming and visualization platform](https://unity3d.com/)
 * [Autodesk Revit - building information modelig (BIM) platform](http://www.autodesk.com/products/revit-family/overview)
 * [Autodesk AutoCAD - computer aided design (CAD) platform](http://www.autodesk.com/products/autocad/overview)
+
+Programming languages to consider:
+
+* Unity 3D - C#, UnityScript (JavaScript) or Boo
+* Autodesk Revit - C# or VB.NET
+* Autodesk AutoCAD - C++, C#, VB.NET or AutoLISP
