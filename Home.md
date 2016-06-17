@@ -17,6 +17,6 @@ Following platforms should be considered during development phase:
 
 Programming languages to consider:
 
-* Unity 3D - C#, UnityScript (JavaScript) or Boo
-* Autodesk Revit - C# or Python
-* Autodesk AutoCAD - C++, C#, VB.NET or AutoLISP
+* Unity 3D: C#, UnityScript (JavaScript) or Boo
+* Autodesk Revit: C# or Python
+* Autodesk AutoCAD: C++, C#, VB.NET or AutoLISP
