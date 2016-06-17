@@ -21,3 +21,9 @@ Programming languages to consider:
 * Unity 3D: C#, UnityScript (JavaScript) or Boo
 * Autodesk Revit: C# or Python
 * Autodesk AutoCAD: C++, C#, VB.NET or AutoLISP
+
+## Examples
+
+Visualization and analysis:
+
+* [CAD/GIS/BIM 3D Visualization](https://www.youtube.com/watch?v=a0dD2nRAGuM)
