@@ -24,7 +24,7 @@ Programming languages to consider:
 
 ## Examples
 
-Visualization and analysis:
+Following examples represent an overview of AreaCAD-GIS platform utilization, visualization, simulation and analytical capabilities:
 
 * [CAD/GIS/BIM 5D visualization video of Banja Luka city center](https://www.youtube.com/watch?v=a0dD2nRAGuM)
 * [AreaCAD-GIS web client presentation targeting local municipality of Banja Luka](http://www.slideshare.net/MaksimSestic/areacadgis-coverage)
