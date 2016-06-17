@@ -27,4 +27,4 @@ Programming languages to consider:
 Visualization and analysis:
 
 * [CAD/GIS/BIM 5D visualization video of Banja Luka city center](https://www.youtube.com/watch?v=a0dD2nRAGuM)
-* [AreaCAD-GIS web client for local municipality of Banja Luka](http://www.slideshare.net/MaksimSestic/areacadgis-coverage)
+* [AreaCAD-GIS web client targeting local municipality of Banja Luka](http://www.slideshare.net/MaksimSestic/areacadgis-coverage)
