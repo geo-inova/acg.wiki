@@ -6,6 +6,7 @@ This repository facilitates a project related to INOVA AreaCAD-GIS concept - set
 
 We recommend following tools when working with repository:
 
+* [Visual Studio Community](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
 * [GitHub Desktop](https://desktop.github.com/)
 * [GitHub Extension for Visual Studio](https://visualstudio.github.com/)
 
