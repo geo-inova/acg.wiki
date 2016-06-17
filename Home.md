@@ -8,3 +8,9 @@ We recommend following tools when working with repository:
 
 * [GitHub Desktop](https://desktop.github.com/)
 * [GitHub Extension for Visual Studio](https://visualstudio.github.com/)
+
+Following platforms should be considered during development phase:
+
+* [Unity 3D - a popular gaming platform](https://unity3d.com/)
+* [Autodesk Revit - a building information modelig (BIM) platform](http://www.autodesk.com/products/revit-family/overview)
+* [Autodesk AutoCAD - computer aided design platform](http://www.autodesk.com/products/autocad/overview)
