@@ -22,6 +22,8 @@ Programming languages to consider:
 * Autodesk Revit: C# or Python
 * Autodesk AutoCAD: C++, C#, VB.NET or AutoLISP
 
+Please read more about prerequisites needed for building & teesting environments.
+
 ## Examples
 
 Following examples represent an overview of AreaCAD-GIS platform utilization, visualization, simulation and analytical capabilities:
