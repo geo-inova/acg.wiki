@@ -22,7 +22,7 @@ Programming languages to consider:
 * Autodesk Revit: C# or Python
 * Autodesk AutoCAD: C++, C#, VB.NET or AutoLISP
 
-Please see more details about building & testing environment [prerequisites](https://github.com/geo-inova/acg/wiki/Prerequisites).
+Please read more details about building & testing environment [prerequisites](https://github.com/geo-inova/acg/wiki/Prerequisites).
 
 ## Examples
 
