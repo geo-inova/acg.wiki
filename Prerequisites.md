@@ -4,7 +4,7 @@ The [Unity 3D](http://unity3d.com/) platform enables you to create 2D and 3D gam
 
 ## Tasks
 
-Initial tasks for new users are installing and learning Unity workflows and capabilities:
+Initial tasks for new repository contributors are installing Unity and learning it's capabilities and design workflows:
 
 * [Download Unity Editor (Personal Edition)](http://unity3d.com/get-unity/download?ref=personal)
 * [Read Unity Manual and related documentation](http://docs.unity3d.com/Manual/index.html)
