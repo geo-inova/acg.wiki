@@ -1,6 +1,6 @@
 # Unity 3D
 
-The Unity 3D platform enables you to create 2D and 3D games, applications and experiences. It is loved throughout the gaming industry for the depth and quality of its optimizations and the speed and efficacy of its workflows – allowing Unity users to produce high-end content fast. Within AreaCAD-GIS concept Unity is being used for content creation, visualization and analysis.
+The [Unity 3D](http://unity3d.com/) platform enables you to create 2D and 3D games, applications and experiences. It is loved throughout the gaming industry for the depth and quality of its optimizations and the speed and efficacy of its workflows – allowing Unity users to produce high-end content fast. Within AreaCAD-GIS concept Unity is being used for content creation, visualization and analysis.
 
 * [Download Unity Editor (Personal Edition)](http://unity3d.com/get-unity/download?ref=personal)
 * [Read Unity Manual and related documentation](http://docs.unity3d.com/Manual/index.html)
