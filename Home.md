@@ -12,11 +12,11 @@ We recommend following tools when working with repository:
 
 Following platforms should be considered during development phase:
 
-* [Unity 3D - popular gaming and visualization platform](https://unity3d.com/)
-* [Autodesk Revit - building information modelig (BIM) platform](http://www.autodesk.com/products/revit-family/overview)
-* [Autodesk AutoCAD - computer aided design (CAD) platform](http://www.autodesk.com/products/autocad/overview)
+* [Unity 3D](https://unity3d.com/) - popular gaming and visualization platform
+* [Autodesk Revit](http://www.autodesk.com/products/revit-family/overview) - building information modelig (BIM) platform
+* [Autodesk AutoCAD](http://www.autodesk.com/products/autocad/overview) - computer aided design (CAD) platform
 
-Programming languages to consider:
+Programming language(s) to consider with regards to underlying platform:
 
 * Unity 3D: C#, UnityScript (JavaScript) or Boo
 * Autodesk Revit: C# or Python
