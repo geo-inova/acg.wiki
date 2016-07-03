@@ -24,6 +24,10 @@ Programming language(s) to consider with regards to underlying platform:
 
 Please read more details about building & testing environment [prerequisites](https://github.com/geo-inova/acg/wiki/Prerequisites).
 
+## Manuals
+
+* [AreaCAD-GIS API Reference](https://rawgit.com/geo-inova/acg/master/doc/help/index.html)
+
 ## Examples
 
 Following examples represent an overview of AreaCAD-GIS platform utilization, visualization, simulation and analytical capabilities:
