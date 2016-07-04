@@ -27,6 +27,8 @@ Please read more details about building & testing environment [prerequisites](ht
 ## Manuals
 
 * [AreaCAD-GIS API Reference](https://rawgit.com/geo-inova/acg/master/doc/help/index.html)
+* [AreaCAD-GIS Concept Explained](http://www.geoinova.com/index.php/en/products/inova-acg)
+* [AreaCAD-GIS Client/Server Specifications](http://www.geoinova.com/attachments/article/41/AreaCAD-GIS%20Technical%20Specification.pdf)
 
 ## Examples
 
