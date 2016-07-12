@@ -13,4 +13,4 @@ Related documentation:
 
 Building class represents a permanent residental, commercial or utility structure.
 
-![Creating a Building Object](https://github.com/geo-inova/acg/blob/master/doc/pics/building-01.png)
+![Creating a Building Object](https://github.com/geo-inova/acg/blob/master/doc/images/building-01.png)
