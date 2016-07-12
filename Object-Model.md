@@ -11,6 +11,6 @@ Related documentation:
 
 ## Building Class
 
-Building class represents a permanent residental, commercial or utility structure. It's based on `AcgBuilding` type found in `ACG.Core` namespace. There are two basic object properties pertaining to Unity 3D visualization: `Geometry` and `Height`.
+Building class represents a permanent residental, commercial or utility structure. It's based on `AcgBuilding` type found in `ACG.Core` namespace. There are two basic object properties pertaining to Unity 3D visualization: `Geometry` (containing polygon geometry of building base) and `Height` (returning computed building height in meters).
 
 ![Creating a Building Object](https://github.com/geo-inova/acg/blob/master/doc/images/building-01.png)
