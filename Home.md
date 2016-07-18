@@ -1,6 +1,6 @@
 # AreaCAD-GIS
 
-This repository facilitates a project related to INOVA AreaCAD-GIS concept - a set of software tools for design, maintenance and analysis of [urban spatially-related structures](https://github.com/geo-inova/acg/wiki/Structures). Based on popular CAD, GIS and BIM platforms, project integrates expert knowledge on spatial planning and infrastructure networks design using Unity 3D, Autodesk Revit and AutoCAD applications and related APIs. The goal is to create beforementioned platform bindings using [INSPIRE](http://inspire.ec.europa.eu/index.cfm/pageid/2) standards, while leveraging game-like ease of use when it comes to design, simulation and reporting workflows.
+This repository facilitates a project related to INOVA AreaCAD-GIS concept - a set of software tools for design, maintenance and analysis of [urban spatially-related structures](https://github.com/geo-inova/acg/wiki/Structures). Based on popular CAD, GIS and BIM platforms, project integrates expert knowledge on spatial planning and infrastructure networks design using Unity 3D, Autodesk Revit and AutoCAD applications and related APIs. The goal is to create beforementioned platform bindings using [INSPIRE](http://inspire.ec.europa.eu/index.cfm/pageid/2) data specifications, while leveraging game-like ease of use when it comes to design, simulation and reporting workflows.
 
 ## Tools
 
