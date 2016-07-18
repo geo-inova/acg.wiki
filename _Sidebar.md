@@ -1,4 +1,4 @@
-### Topics
+### Table of Contents
 
 1. [About](https://github.com/geo-inova/acg/wiki)
 2. [Prerequisites](https://github.com/geo-inova/acg/wiki/Prerequisites)
