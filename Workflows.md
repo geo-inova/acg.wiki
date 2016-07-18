@@ -1,5 +1,12 @@
 # AutoCAD Workflows
 
+## Convert Polygons to Polylines
+
+Prerequisites: AutoCAD or AutoCAD Map 3D or AutoCAD Civil 3D
+
+1. Open DWG or DXF drawing containing polygonal AreaCAD-GIS entities.
+
+
 ## Export DWG/DXF to SHP
 
 Prerequisites: AutoCAD Map 3D or AutoCAD Civil 3D
