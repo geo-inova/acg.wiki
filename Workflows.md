@@ -20,3 +20,11 @@ Prerequisites: AutoCAD Map 3D or AutoCAD Civil 3D
 5. Close opened drawing file without saving it.
 
 # Unity 3D Workflows
+
+## Import Unity Assets From Repository
+
+1. Build the `ACG.sln` solution using Visual Studio.
+2. Create new Unity 3D project.
+3. Find project's `..\Assets` folder on disk (commonly found under MyDocuments).
+4. Copy all files from solution's `..\bin` folder to Unity project's `..\Assets` folder, except `ACG.Plugins.Unity.dll`.
+5. Copy all files from solution's `..\src\ACG.Plugins.Unity` folder to Unity project's `..\Assets` folder.
