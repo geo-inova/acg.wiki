@@ -33,4 +33,4 @@ Prerequisites: AutoCAD Map 3D or AutoCAD Civil 3D
 2. Run `make-unity.bat` batch file found in repository root folder.
 3. Find existing project's `..\Assets` folder on disk (commonly found under MyDocuments).
 4. Copy all files from solution's `..\ext\unity-project\Assets` folder to existing Unity project's `..\Assets` folder.
-5. Open existing Unity project.
+5. Open existing Unity project using Unity 3D.
