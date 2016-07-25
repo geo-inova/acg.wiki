@@ -24,13 +24,13 @@ Prerequisites: AutoCAD Map 3D or AutoCAD Civil 3D
 ## Open Template Unity Project
 
 1. Build the `ACG.sln` solution using Visual Studio.
-2. Find template Unity project's assets folder at `..\ext\unity-project\Assets`.
-3. Copy all files from solution's `..\bin` folder to Unity project's `..\Assets` folder, except `ACG.Core.Tests.dll`.
-4. Open template Unity project found at `..\ext\unity-project` folder using Unity 3D.
+2. Run `make-unity.bat` batch file found in repository root folder.
+3. Open template Unity project found at `..\ext\unity-project` folder using Unity 3D.
 
 ## Import Unity Assets To Existing Project
 
 1. Build the `ACG.sln` solution using Visual Studio.
-2. Find existing project's `..\Assets` folder on disk (commonly found under MyDocuments).
-3. Copy all files from solution's `..\ext\unity-project\Assets` folder to existing Unity project's `..\Assets` folder, except `ACG.Core.Tests.dll`.
-4. Open existing Unity project.
+2. Run `make-unity.bat` batch file found in repository root folder.
+3. Find existing project's `..\Assets` folder on disk (commonly found under MyDocuments).
+4. Copy all files from solution's `..\ext\unity-project\Assets` folder to existing Unity project's `..\Assets` folder.
+5. Open existing Unity project.
